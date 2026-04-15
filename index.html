@@ -1,109 +1,49 @@
 <!DOCTYPE html>
-<html lang="en">
-
-  <head>
-    <meta charset="UTF-8">
-    <title>Untitled</title>
-    
-
-  </head>
-    
-  <body>
-  <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta name="google-site-verification" content="_g9wWKvKN8ZLmv5Ivlj60mPFAWN5irunorSCDdMvNz0" />
+    <meta name="google-site-verification" content="wtU5WV-Z6hfrwpa1gj1rl78zFkwPNlo37OyVQlVs-Z8" />
     
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <title>Streaming Empire Combat - Portail Premium</title>
+    <title>Streaming Empire Kombat - Portail Premium</title>
     
     <style>
         :root { --red: #ff3c00; --dark: #050505; --card: #151515; }
-        
-        body { 
-            background: var(--dark); color: white; font-family: 'Arial Black', sans-serif; 
-            margin: 0; padding: 0; overflow-x: hidden;
-        }
+        body { background: var(--dark); color: white; font-family: 'Arial Black', sans-serif; margin: 0; padding: 0; }
 
-        /* HEADER AVEC LE LOGO SERPENT */
         header {
             background: #000; padding: 25px; text-align: center;
             border-bottom: 3px solid var(--red); box-shadow: 0 0 25px rgba(255, 60, 0, 0.6);
         }
         
-        /* LOGO STYLE MORTAL KOMBAT */
-        .logo-kombat {
-            font-size: 35px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 15px;
-            text-transform: uppercase;
-        }
-        
-        .snake-icon {
-            font-size: 50px;
-            filter: drop-shadow(0 0 10px var(--red));
-        }
-
+        .logo-kombat { font-size: 28px; display: flex; align-items: center; justify-content: center; gap: 15px; text-transform: uppercase; }
+        .snake-icon { font-size: 45px; filter: drop-shadow(0 0 10px var(--red)); }
         .logo-kombat span { color: var(--red); text-shadow: 0 0 15px var(--red); }
 
-        /* GRILLE DES SITES */
         .container { padding: 40px 10%; }
-        h2 { border-left: 5px solid var(--red); padding-left: 15px; margin-bottom: 30px; font-size: 20px; text-transform: uppercase;}
+        h2 { border-left: 5px solid var(--red); padding-left: 15px; margin-bottom: 30px; font-size: 18px; text-transform: uppercase;}
 
-        .grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-            gap: 25px;
-        }
+        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 25px; }
 
-        /* CARTES DES SITES */
         .site-card {
-            background: var(--card);
-            border: 2px solid #333;
-            border-radius: 12px;
-            padding: 30px 20px;
-            text-align: center;
-            transition: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-            cursor: pointer;
-            text-decoration: none;
-            color: white;
-            display: block;
-            position: relative;
+            background: var(--card); border: 2px solid #333; border-radius: 12px;
+            padding: 30px 20px; text-align: center; transition: 0.4s;
+            cursor: pointer; text-decoration: none; color: white; display: block;
         }
 
-        .site-card:hover {
-            border-color: var(--red);
-            transform: scale(1.05);
-            box-shadow: 0 10px 40px rgba(255, 60, 0, 0.4);
-        }
-
-        .site-emoji {
-            font-size: 55px;
-            margin-bottom: 15px;
-            display: block;
-            filter: drop-shadow(0 0 5px rgba(255,255,255,0.2));
-        }
-
-        .site-name { font-size: 19px; margin-bottom: 20px; font-weight: bold; letter-spacing: 1px; }
+        .site-card:hover { border-color: var(--red); transform: scale(1.05); box-shadow: 0 10px 40px rgba(255, 60, 0, 0.4); }
+        .site-emoji { font-size: 55px; margin-bottom: 15px; display: block; }
+        .site-name { font-size: 18px; margin-bottom: 20px; font-weight: bold; }
         
         .btn-go {
             background: linear-gradient(90deg, #991b00, #ff3c00);
-            color: white; padding: 12px 20px;
-            border-radius: 6px; font-size: 13px; font-weight: bold;
-            text-transform: uppercase;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+            color: white; padding: 12px 20px; border-radius: 6px; font-size: 12px; font-weight: bold; text-transform: uppercase;
         }
 
-        /* ZONE PUB */
         .ad-space {
-            width: 90%; max-width: 728px; height: 70px;
-            background: #111; border: 1px dashed #444;
+            width: 90%; max-width: 728px; height: 70px; background: #111; border: 1px dashed #444;
             margin: 25px auto; display: flex; align-items: center; justify-content: center;
-            color: #555; font-size: 11px; text-transform: uppercase; letter-spacing: 2px;
+            color: #555; font-size: 10px; text-transform: uppercase;
         }
     </style>
 </head>
@@ -117,43 +57,33 @@
     </div>
 </header>
 
-<div class="ad-space">Espace Publicitaire — En attente de monétisation</div>
+<div class="ad-space">Espace Publicitaire — Monétisation Active</div>
 
 <div class="container">
     <h2>Sites de Streaming Partenaires</h2>
-    
     <div class="grid">
-        
         <a href="https://shrinkme.click/AEGUk96T" target="_blank" class="site-card">
             <span class="site-emoji">👑</span>
             <div class="site-name">EMPIRE STREAMING</div>
             <div class="btn-go">ACCÉDER (PUB)</div>
         </a>
-
         <a href="https://shrinkme.click/sgsXJ" target="_blank" class="site-card">
             <span class="site-emoji">⚔️</span>
             <div class="site-name">XALAFIX</div>
             <div class="btn-go">ACCÉDER (PUB)</div>
         </a>
-
         <a href="https://shrinkme.click/VUyLM" target="_blank" class="site-card">
             <span class="site-emoji">💎</span>
             <div class="site-name">WIFLIX</div>
             <div class="btn-go">ACCÉDER (PUB)</div>
         </a>
-
         <a href="https://shrinkme.click/ylGAdeH4" target="_blank" class="site-card">
             <span class="site-emoji">🎬</span>
             <div class="site-name">PLEX TV</div>
-            <div class="btn-go)ACCÉDER (PUB)</div>
+            <div class="btn-go">ACCÉDER (PUB)</div>
         </a>
-
     </div>
 </div>
 
 </body>
-</html>
-    
-  </body>
-  
 </html>
